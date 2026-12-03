@@ -466,7 +466,7 @@ If you find GeOPD or GeoContext-5K useful for your research, please consider cit
 ```bibtex
 @misc{luo2026seeingrightcontextgrounded,
       title={Seeing the Right Context: Grounded On-Policy Distillation for Remote Sensing},
-      author={Yichang Luo and Hourun Zhu and Shixiong Liu and Kan Wei and Shi Liang and Yidan Zhang and Lei Wang},
+      author={Yichang Luo and Hourun Zhu and Shixiong Liu and Kan Wei and Shi Liang and Lei Wang},
       year={2026},
       eprint={2611.34700},
       archivePrefix={arXiv},
